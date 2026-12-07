@@ -1,0 +1,6 @@
+{
+  "name": "BhoutoLab — Physics 1st Paper Interactive Lab",
+  "description": "Complete interactive digital physics laboratory for Physics 1st Paper (পদার্থবিজ্ঞান প্রথম পত্র) with 12 real-time simulations, dynamic graphs, KaTeX formulas, and Bangla explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
